@@ -1,0 +1,43 @@
+## Composer
+
+There are two ways to install this package with composer. A manual way or a command line way.
+
+### Command line
+
+    composer require marwelln/basset:@stable
+
+### Manual
+
+Open up `composer.json` and add "marwelln/basset": "@stable" to your `require` block.
+
+    "require": {
+        "marwelln/basset": "@stable"
+    }
+
+After editing the `composer.json` file you need to update. To do so, run `composer update`. This is done automatically if you add the package using the command line.
+
+# Make it Laravel ready
+
+Continuing on after adding the package and updating composer (`composer update`) you need to add the service provider.
+
+Do so by opening up `app/config/app.php`, search for the `providers` array and add `'Basset\BassetServiceProvider'`.
+
+    'providers' => array(
+        ...
+        'Basset\BassetServiceProvider'
+        ...
+    )
+
+If you want to add Basset collections with the `Basset` facade (not required) you need to update the `alias` array in `app/config/app.php` with `'Basset' => 'Basset\Facade'`.
+
+    'aliases' => array(
+        ...
+       'Basset' => 'Basset\Facade'
+        ...
+    )
+
+#### Configuration file
+
+If you opt out from using the `Basset` facade, publishing the config file is highly suggested. This is where you can have all your collections.
+
+To publish it, use `php artisan config:publish marwelln/basset`.
