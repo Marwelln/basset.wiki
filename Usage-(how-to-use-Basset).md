@@ -1,5 +1,3 @@
-# How to use Basset
-
 You use Basset by creating collections. This collections contains your assets you want to use. The recommended way to create collections is by adding them to your package configuration file. [See installation page](Installation#configuration-file) on how to publish the configuration file.
 
 ## Configuration file
