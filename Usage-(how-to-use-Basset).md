@@ -1,0 +1,19 @@
+# How to use Basset
+
+You use Basset by creating collections. This collections contains your assets you want to use. The recommended way to create collections is by adding them to your package configuration file. [See installation page](Installation#configuration-file) on how to publish the configuration file.
+
+## Configuration file
+
+Open up `app/config/packages/marwelln/basset/config.php` and look for the `collections` array. This is where you store your collections with a `key => closure`. 
+
+Say you want to add your `styles.css` and it located in `public/assets/css/styles.css`, then you use this collection:
+
+    'app' => function($collection) {
+        $collection->add('assets/css/styles.css');
+    }
+
+You can then display it in your Blade file by using `@stylesheets('app')` inside your `<head>` tags.
+
+    <head>
+        @stylesheets('app')
+    </head>
