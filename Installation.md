@@ -8,7 +8,7 @@ There are two ways to install this package with composer. A manual way or a comm
 
 ### Manual
 
-Open up `composer.json` and add "marwelln/basset": "@stable" to your `require` block.
+Open up `composer.json` and add `"marwelln/basset": "@stable"` to your `require` block.
 
     "require": {
         "marwelln/basset": "@stable"
