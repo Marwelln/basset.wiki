@@ -40,4 +40,10 @@ If you want to add Basset collections with the `Basset` facade (not required) yo
 
 If you opt out from using the `Basset` facade, publishing the config file is highly suggested. This is where you can have all your collections.
 
-To publish it, use `php artisan config:publish marwelln/basset`.
+To publish it on **Laravel 4.2 or earlier**, use:
+
+    php artisan config:publish marwelln/basset
+
+To publish it on **Laravel 4.3 or later**, use:
+
+    php artisan publish:config marwelln/basset
