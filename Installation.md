@@ -20,7 +20,7 @@ After editing the `composer.json` file you need to update. To do so, run `compos
 
 Continuing on after adding the package and updating composer (`composer update`) you need to add the service provider.
 
-Do so by opening up `app/config/app.php`, search for the `providers` array and add `'Basset\BassetServiceProvider'`.
+Do so by opening up `app/config/app.php` (or `config/app` in Laravel 4.3), search for the `providers` array and add `'Basset\BassetServiceProvider'`.
 
     'providers' => array(
         ...
