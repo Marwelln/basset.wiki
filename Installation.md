@@ -20,7 +20,7 @@ After editing the `composer.json` file you need to update. To do so, run `compos
 
 Continuing on after adding the package and updating composer (`composer update`) you need to add the service provider.
 
-Do so by opening up `app/config/app.php` (or `config/app.php` in Laravel 4.3), search for the `providers` array and add `'Basset\BassetServiceProvider'`.
+Do so by opening up `app/config/app.php` (or `config/app.php` in Laravel 5.0), search for the `providers` array and add `'Basset\BassetServiceProvider'`.
 
     'providers' => array(
         ...
@@ -44,6 +44,6 @@ To publish it on **Laravel 4.2 or earlier**, use:
 
     php artisan config:publish marwelln/basset
 
-To publish it on **Laravel 4.3 or later**, use:
+To publish it on **Laravel 5.0 or later**, use:
 
     php artisan publish:config marwelln/basset
