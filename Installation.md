@@ -48,6 +48,8 @@ To publish it on **Laravel 5.0 or later**, use:
 
     php artisan publish:config marwelln/basset
 
+#### Different public path
+
 If you have changed your public path (to for example `public_html`) in Laravel 5, the `publish` command will fail as it can't find the path. To fix this, add a binding to `app/Providers/AppServiceProvider.php` inside the `register` method:
 
 	public function register()
