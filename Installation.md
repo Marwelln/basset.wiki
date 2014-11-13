@@ -1,6 +1,6 @@
 ## Composer
 
-There are two ways to install this package with composer. A manual way or a command line way.
+There are two ways to install this package with composer. A manual way or a command line way. **If you want to use the Laravel 5 ready branch, change _@stable_ to _5.*@dev_.**
 
 ### Command line
 
