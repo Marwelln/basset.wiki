@@ -2,7 +2,7 @@ You use Basset by creating collections. This collections contains your assets yo
 
 ## Configuration file
 
-Open up `app/config/packages/marwelln/basset/config.php` and look for the `collections` array. This is where you store your collections with a `key => closure`. 
+Open up `config/basset.php` (`app/config/packages/marwelln/basset/config.php` in Laravel 4) and look for the `collections` array. This is where you store your collections with a `key => closure`. 
 
 Say you want to add your `styles.css` and it located in `public/assets/css/styles.css`, then you use this collection:
 
