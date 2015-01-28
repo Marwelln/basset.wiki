@@ -49,7 +49,7 @@ To publish it on **Laravel 4.2 or earlier**, use:
 
 To publish it on **Laravel 5.0 or later**, use:
 
-    php artisan publish:config marwelln/basset
+    php artisan vendor:publish
 
 #### Different public path
 
