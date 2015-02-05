@@ -20,6 +20,12 @@ You can then display it in your Blade file by using `@stylesheets('app')` inside
 
 When you are ready for production you must create production ready files. You do that with artisan.
 
+Laravel 5:
+
+    php artisan basset --production
+
+Laravel 4:
+
     php artisan basset:build --production
 
 Production assets will be merged to one single file (per type). See [this wiki page](How-does-Basset-work) for more information.
