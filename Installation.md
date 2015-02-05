@@ -3,7 +3,7 @@
 There are two ways to install this package with composer. A manual way or a command line way. 
 
 ##### Laravel 4
-If you want to use the Laravel 5 ready branch, change **@stable** to **4.*@dev**.
+If you want to use Basset with Laravel 4 you need to change **@stable** to **4.*@dev**.
 
 ### Command line
 
