@@ -2,8 +2,8 @@
 
 There are two ways to install this package with composer. A manual way or a command line way. 
 
-##### Laravel 5
-If you want to use the Laravel 5 ready branch, change **@stable** to **5.*@dev**.
+##### Laravel 4
+If you want to use the Laravel 5 ready branch, change **@stable** to **4.*@dev**.
 
 ### Command line
 
@@ -23,7 +23,7 @@ After editing the `composer.json` file you need to update. To do so, run `compos
 
 Continuing on after adding the package and updating composer (`composer update`) you need to add the service provider.
 
-Do so by opening up `app/config/app.php` (or `config/app.php` in Laravel 5.0), search for the `providers` array and add `'Basset\BassetServiceProvider'`.
+Do so by opening up `config/app.php` (or `app/config/app.php` in Laravel 4), search for the `providers` array and add `'Basset\BassetServiceProvider'`.
 
     'providers' => array(
         ...
@@ -43,13 +43,13 @@ If you want to add Basset collections with the `Basset` facade (not required) yo
 
 If you opt out from using the `Basset` facade, publishing the config file is highly suggested. This is where you can have all your collections.
 
-To publish it on **Laravel 4.2 or earlier**, use:
-
-    php artisan config:publish marwelln/basset
-
-To publish it on **Laravel 5.0 or later**, use:
+To publish it on **Laravel 5**, use:
 
     php artisan vendor:publish
+
+To publish it on **Laravel 4**, use:
+
+    php artisan config:publish marwelln/basset
 
 #### Different public path
 
