@@ -1,6 +1,6 @@
 It is recommended to ignore the development build folders created by `Basset` for less issues between multiple people within same Git project.
 
-To ignore the builds folder, run this in...
+To ignore the builds folder, run this from the root of your app.
 
 **Windows**
 
