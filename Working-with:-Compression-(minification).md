@@ -16,5 +16,5 @@ $collection->add('path/to/file.less')->apply('CssMin');
 Keep in mind though that minification will only run with the `production` environment. You will always have multiple files when working on your development environment for easier debugging. See [this wiki page](How-does-Basset-work) for more information.
 
 ~~~
-php artisan basset:build --production
+php artisan basset --production
 ~~~
